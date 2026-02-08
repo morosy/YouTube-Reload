@@ -4,17 +4,21 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>YouTube-Reload</title>
-
     <link rel="stylesheet" href="popup.css" />
 </head>
 <body>
-    <div class="row">
-        <div>YouTube Reload</div>
-        <label>
-            <input id="toggle" type="checkbox" />
-            有効
+    <div class="header">
+        <div class="title">YouTube-Reload</div>
+
+        <label class="switch">
+            <input id="toggle" class="switch__input" type="checkbox" />
+            <span class="switch__track">
+                <span class="switch__thumb"></span>
+            </span>
         </label>
     </div>
+
+    <div id="status" class="status"></div>
 
     <div class="hint">
         YouTubeの再生ページに入ったら1回だけリロードします。<br/>
