@@ -1,0 +1,26 @@
+{
+    "manifest_version": 3,
+    "name": "YouTube-Reload",
+    "version": "1.0.0",
+    "description": "YouTubeの再生ページへ遷移したら1回だけリロードします（動画→動画も対応）",
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "permissions": [
+        "storage"
+    ],
+    "host_permissions": [
+        "https://www.youtube.com/*"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.youtube.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_start"
+        }
+    ]
+}
